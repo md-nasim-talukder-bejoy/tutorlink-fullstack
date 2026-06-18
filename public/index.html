@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Tutor - Home</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">Student_Core</div>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="login.html" id="loginBtn">Login</a>
+                <a href="register.html" id="registerBtn">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <h1>Find the Perfect Tutor Instantly</h1>
+            
+            
+            <form id="searchForm" class="search-box">
+                <input type="text" id="areaInput" placeholder="Enter Area (e.g., Mirpur, Uttara)">
+                <input type="text" id="subjectInput" placeholder="Enter Subject (e.g., Math, Physics)">
+                <select id="mediumSelect">
+                    <option value="">Select Medium</option>
+                    <option value="Bangla">Bangla</option>
+                    <option value="English">English</option>
+                </select>
+                <button type="submit">Search Now</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="tutor-section">
+        <div class="container">
+            <h2>Available Tutors</h2>
+            <div id="tutorGrid" class="tutor-grid">
+                <p class="loading-text">Loading verified tutors...</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
